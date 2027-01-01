@@ -244,6 +244,7 @@ h1 {
 }
 
 .section-heading { margin-bottom: 1.45rem; }
+.hosting-note { max-width: 75ch; margin: 0.75rem 0 0; color: var(--muted); }
 h2 { margin-top: 0.28rem; font-size: clamp(2.2rem, 5vw, 3.55rem); letter-spacing: -0.052em; }
 
 .agent-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.85rem; }
@@ -274,6 +275,16 @@ h2 { margin-top: 0.28rem; font-size: clamp(2.2rem, 5vw, 3.55rem); letter-spacing
 .card-index { color: var(--muted); font: 0.69rem/1.4 var(--mono); text-align: right; text-transform: uppercase; }
 .card h3 { margin-top: 1.3rem; font-size: 1.2rem; letter-spacing: -0.025em; }
 .card p { margin: 0.65rem 0 1.15rem; color: var(--muted); font-size: 0.94rem; }
+.card-hosting {
+  align-self: flex-start;
+  margin-bottom: 0.85rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 0.4rem;
+  background: var(--tag);
+  color: var(--ink);
+  font-size: 0.75rem;
+}
+.card-hosting a { color: var(--accent); text-underline-offset: 0.22em; }
 
 .card-links {
   column-gap: 0.95rem;
