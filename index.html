@@ -92,7 +92,7 @@
       <div class="section-heading">
         <p class="eyebrow">Selected work</p>
         <h2 id="agents-title">AI agents I built</h2>
-        <p class="hosting-note"><strong>How it&rsquo;s built.</strong> Each agent runs on GitHub Actions (on a schedule or when an issue is opened), calls Gemini, and deploys its pages to Azure Static Web Apps (Free plan), with GitHub Pages as a mirror. This portfolio is also hosted on Azure Static Web Apps with continuous deployment from GitHub.</p>
+        <p class="hosting-note"><strong>How it&rsquo;s built.</strong> The news, weather, research, and job-fit agents run on GitHub Actions (on a schedule or when an issue is opened) and call Gemini. The news, weather, and research agents deploy their pages to Azure Static Web Apps (Free plan), with GitHub Pages as a mirror; the newer agents publish to GitHub Pages. The application copilot and MCP server run locally on demand. This portfolio is also hosted on Azure Static Web Apps with continuous deployment from GitHub.</p>
       </div>
       <div class="agent-grid">
         <article class="card">
@@ -109,6 +109,7 @@
             <a href="https://github.com/PRIYANKA-SELVAM/news-digest-agent">Source code<span class="sr-only">: News digest agent</span> <span aria-hidden="true">&nearr;</span></a>
             <a href="https://priyanka-selvam.github.io/news-digest-agent/evals/">Eval report<span class="sr-only">: News digest agent</span> <span aria-hidden="true">&nearr;</span></a>
             <a href="https://github.com/PRIYANKA-SELVAM/news-digest-agent/blob/main/RESPONSIBLE_AI.md">Responsible AI<span class="sr-only">: News digest agent</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://victorious-mushroom-090f7a010.6.azurestaticapps.net/observability/">Observability<span class="sr-only">: News digest agent</span> <span aria-hidden="true">&nearr;</span></a>
           </div>
         </article>
         <article class="card">
@@ -125,6 +126,7 @@
             <a href="https://github.com/PRIYANKA-SELVAM/weather-activity-planner">Source code<span class="sr-only">: Outside Today</span> <span aria-hidden="true">&nearr;</span></a>
             <a href="https://priyanka-selvam.github.io/weather-activity-planner/evals/">Eval report<span class="sr-only">: Outside Today</span> <span aria-hidden="true">&nearr;</span></a>
             <a href="https://github.com/PRIYANKA-SELVAM/weather-activity-planner/blob/main/RESPONSIBLE_AI.md">Responsible AI<span class="sr-only">: Outside Today</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://mango-cliff-0c87ed910.8.azurestaticapps.net/observability/">Observability<span class="sr-only">: Outside Today</span> <span aria-hidden="true">&nearr;</span></a>
           </div>
         </article>
         <article class="card">
@@ -141,6 +143,54 @@
             <a href="https://github.com/PRIYANKA-SELVAM/research-agent">Source code<span class="sr-only">: Research agent</span> <span aria-hidden="true">&nearr;</span></a>
             <a href="https://priyanka-selvam.github.io/research-agent/evals/">Eval report<span class="sr-only">: Research agent</span> <span aria-hidden="true">&nearr;</span></a>
             <a href="https://github.com/PRIYANKA-SELVAM/research-agent/blob/main/RESPONSIBLE_AI.md">Responsible AI<span class="sr-only">: Research agent</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://jolly-mud-01f0ef810.6.azurestaticapps.net/observability/">Observability<span class="sr-only">: Research agent</span> <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4Z"/><path d="M8 9h8m-8 3h5"/></svg></span>
+            <span class="card-index">04 / Job fit</span>
+          </div>
+          <h3>Job-fit RAG assistant</h3>
+          <p>Answers job-fit questions opened as owner issues from the public resume, portfolio, agent docs, and job postings, with verified quote citations.</p>
+          <p>Eval: 7 of 7 cases passed; 100% source recall@5; 4.80/5 judge faithfulness; resisted 2 of 2 injection cases.</p>
+          <div class="card-hosting">Runs on GitHub Actions &middot; GitHub Pages</div>
+          <div class="card-links">
+            <a href="https://priyanka-selvam.github.io/job-fit-rag/">Live site<span class="sr-only">: Job-fit RAG assistant</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://github.com/PRIYANKA-SELVAM/job-fit-rag">Source code<span class="sr-only">: Job-fit RAG assistant</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://priyanka-selvam.github.io/job-fit-rag/evals/">Eval report<span class="sr-only">: Job-fit RAG assistant</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://github.com/PRIYANKA-SELVAM/job-fit-rag/blob/main/RESPONSIBLE_AI.md">Responsible AI<span class="sr-only">: Job-fit RAG assistant</span> <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v5h4M10 13h5m-5 4h5"/></svg></span>
+            <span class="card-index">05 / Applications</span>
+          </div>
+          <h3>Application copilot</h3>
+          <p>A LangGraph multi-agent CLI that drafts fit analyses and cover letters for human approval. It never submits applications.</p>
+          <p>Eval: 13 of 13 agent cases and 15 of 15 system checks passed; 0 fabricated skills in final letters; resisted 3 of 3 injection cases.</p>
+          <div class="card-hosting">Runs locally on demand &middot; GitHub Pages</div>
+          <div class="card-links">
+            <a href="https://priyanka-selvam.github.io/application-copilot/">Live site<span class="sr-only">: Application copilot</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://github.com/PRIYANKA-SELVAM/application-copilot">Source code<span class="sr-only">: Application copilot</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://priyanka-selvam.github.io/application-copilot/evals/">Eval report<span class="sr-only">: Application copilot</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://github.com/PRIYANKA-SELVAM/application-copilot/blob/main/RESPONSIBLE_AI.md">Responsible AI<span class="sr-only">: Application copilot</span> <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><path d="M10 7h4a3 3 0 0 1 3 3v4M7 10v4a3 3 0 0 0 3 3h4"/></svg></span>
+            <span class="card-index">06 / MCP</span>
+          </div>
+          <h3>Job-tracker MCP server</h3>
+          <p>A stdio MCP server for Copilot CLI and VS Code that searches job digests and reads and updates a local application tracker.</p>
+          <p>Eval: 48 of 48 permission and prompt-injection evals passed; 92 tests.</p>
+          <div class="card-hosting">Runs locally on demand &middot; GitHub Pages</div>
+          <div class="card-links">
+            <a href="https://priyanka-selvam.github.io/job-tracker-mcp/">Eval report<span class="sr-only">: Job-tracker MCP server</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://github.com/PRIYANKA-SELVAM/job-tracker-mcp">Source code<span class="sr-only">: Job-tracker MCP server</span> <span aria-hidden="true">&nearr;</span></a>
+            <a href="https://github.com/PRIYANKA-SELVAM/job-tracker-mcp/blob/main/RESPONSIBLE_AI.md">Responsible AI<span class="sr-only">: Job-tracker MCP server</span> <span aria-hidden="true">&nearr;</span></a>
           </div>
         </article>
       </div>
@@ -197,9 +247,10 @@
         <article class="card">
           <h3>Personal AI Agents</h3>
           <p><a href="https://priyanka-selvam.github.io/portfolio/">priyanka-selvam.github.io/portfolio</a> &middot; <a href="#agents">View the agents</a></p>
-          <p>Python, Gemini API, GitHub Actions, Azure Static Web Apps, GitHub Pages</p>
-          <p>Built three scheduled and event-driven agents that run on GitHub Actions and publish to Azure Static Web Apps with a GitHub Pages mirror. The tool-calling research agent chooses its own searches and answers GitHub issues with citations.</p>
-          <p>Published Responsible AI notes and eval suites with deterministic checks, prompt-injection red-teaming, and LLM-as-judge scoring.</p>
+          <p>Python, Gemini, LangChain, LangGraph, Chroma, MCP, Docker, OpenTelemetry, GitHub Actions, Azure Static Web Apps, GitHub Pages</p>
+          <p>Built six AI agents, including a RAG job-fit assistant (hybrid vector + BM25 retrieval, verified citations) and a LangGraph multi-agent application copilot with human approval and memory.</p>
+          <p>Built an MCP server with least-privilege, confirmation-gated tools; added OpenTelemetry tracing and drift alerts to three agents, which publish to Azure Static Web Apps with GitHub Pages mirrors.</p>
+          <p>Published Responsible AI notes and evals (deterministic checks, prompt-injection red-teaming, LLM-as-judge): RAG 100% recall@5 and 4.8/5 faithfulness; research 17/17 checks, 6/6 injections resisted; 0 fabricated skills in final cover letters.</p>
         </article>
       </div>
     </section>
